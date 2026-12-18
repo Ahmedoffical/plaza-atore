@@ -1,0 +1,2 @@
+# plaza-atore
+store
